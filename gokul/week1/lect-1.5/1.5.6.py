@@ -5,3 +5,7 @@
 #     n=input()
 #     print("Hello",n,"How is the weather in" ,n )
 #     ```
+#output:
+# Which place are you in 
+# Raja
+# Hello, Raja, How is the weather in,Raja

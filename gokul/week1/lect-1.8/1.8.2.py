@@ -3,3 +3,6 @@
 #     x=false
 #     print(type(x))
 #     ```
+
+#output:
+#<class 'bool'>

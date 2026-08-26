@@ -7,3 +7,9 @@
 # print(n/2)
 # print(n-n)
 #     ```
+#output:
+9
+9
+12
+1.5
+0

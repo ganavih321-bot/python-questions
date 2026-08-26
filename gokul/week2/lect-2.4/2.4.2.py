@@ -6,3 +6,17 @@
 # Multiply x by 2.
 # Divide x by 3.
 # Print the value of x after each operation.
+
+x=10
+b=3
+print(x+b)
+print(x)
+c=4
+print(x-c)
+print(x)
+d=2
+print(x*d)
+print(x)
+e=3
+print(x/e)
+print(x)

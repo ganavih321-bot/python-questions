@@ -12,3 +12,9 @@ OUTPUT: 'not eligible'
 INPUT: 120000
 OUTPUT: 'eligible'
 '''
+
+salary=int(input("Enter the salary: "))
+if salary>90000:
+    print("eligible")
+else:
+    print("not eligible")

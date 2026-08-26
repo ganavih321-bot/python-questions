@@ -4,3 +4,4 @@
 and=24
 print(and+6)
 '''
+SyntaxError

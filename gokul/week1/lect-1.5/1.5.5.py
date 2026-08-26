@@ -2,3 +2,8 @@
 #     ```
 #     hello, Gokul , How are you?
 #     ```
+n=input("Ganavi")
+print("'hello',n,'How are you?'")
+
+#output:
+#hello,Ganavi,How are you?

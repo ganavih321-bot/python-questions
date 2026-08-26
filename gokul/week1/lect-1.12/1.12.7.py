@@ -4,3 +4,6 @@
 #     x=LINE-2
 #     print(a[x])
 #     ```
+a="gokul"
+x=len(a)
+print(a[x-1])

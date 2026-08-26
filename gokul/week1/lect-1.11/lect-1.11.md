@@ -5,22 +5,29 @@
     ```
     s='coffee'
     t='bread'
-    print(s)
-    print(t)
-    print(s+t)
+    print(s)  #coffee
+    print(t)  #bread
+    print(s+t)  #coffebread
     ```
+
 1. what wil be the output?
     ```
     s='coffee'
     t='bread'
 
-    print(s[0])
+    print(s[0])     
     print(s[1])
     print(s[2])
     print(s[1:3])
     print(s[1:5])
     print(s-t)
-    ```
+    ``` 
+    c
+    o
+    f
+    of
+    offe
+    #type error
 
 1. guess the output
     ```
@@ -28,10 +35,14 @@
     a=s[0]
     b=s[7]
     c=s[4]
-    print(a)
+    print(a) 
     print(b)
     print(a+b+c)
     ```
+    0
+    7
+    074
+
 1. modify the code so that the output is integer 13
     ```
     s='0123456789'
@@ -39,3 +50,6 @@
     b=s[7]
     print(a+b)
     ```
+a=s[1]
+b=s[3]
+print(a+b)

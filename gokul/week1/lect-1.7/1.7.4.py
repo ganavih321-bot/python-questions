@@ -10,3 +10,11 @@
     # print(type(l[1]))
 #     ```
 
+#output:
+#<class 'list'>
+30
+#<class 'int'>
+10
+#<class 'int'>
+20.2
+#<class 'float'>

@@ -1,6 +1,6 @@
 # write a python code where you will take an input number k and a string s.
 # you have to move the string by k characters to the right
-
+#improve
 # TestCase 1
 '''
 INPUT:
@@ -18,3 +18,13 @@ INPUT:
 OUTPUT:
     'wbyhhuc'
 '''
+
+
+alpha="abcdefghijklmnopqrstuvwxyz"
+
+ip="chennai"
+k=20
+op=""
+for i in ip:
+    op+=alpha[(alpha.index(i)+k)%26]
+print(op)

@@ -1,2 +1,2 @@
 # 1. what is lexicographic order?
-  
+#  Lexicographic order (also called dictionary order) is a way of ordering sequences, such as words, strings, or lists, by comparing their elements from left to right.

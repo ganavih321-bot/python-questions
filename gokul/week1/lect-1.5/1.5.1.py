@@ -3,3 +3,5 @@
 #     ```
 #     n=input()
 #     ```
+#output:
+# the datatype of n is str

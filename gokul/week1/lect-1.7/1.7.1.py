@@ -7,3 +7,9 @@
 #     print('r is of type:',type(r))
 #     print('s is of type:',type(s))
 #     ```
+
+
+# output:
+#n is of type: <class 'int'>
+#r is of type: <class 'float'>
+#s is of type: <class 'str'>

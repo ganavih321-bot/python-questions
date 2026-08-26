@@ -3,3 +3,7 @@
 # LINE-1
 # LINE-2
 # ```
+#line1
+a = int(input())
+#line2
+print(a**2)

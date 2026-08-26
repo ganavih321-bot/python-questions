@@ -4,3 +4,6 @@ print(l)
 
 
 # Try to understand why the first print is giving `None` and the second print is giving the `sorted list``
+
+# l.sort()-sorts the list, print(l.sort())-prints none
+# because we did not mention anything inside the  print(l.sort()) sort function

@@ -4,3 +4,6 @@ l=random.sample(list(range(10000)),1000)
 print(l)
 
 # try guessing the output, and write the same code again
+
+#output:
+# it prints random numbers in btw 10000 but excluding 10000

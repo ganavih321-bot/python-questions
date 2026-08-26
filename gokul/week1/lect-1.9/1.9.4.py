@@ -3,7 +3,7 @@
 #     a="gokul"
 #     b="india"
 #     c=3*b
-#     print(c)
+#     print(c) # indiaindiaindia
 #     d=a*b
-#     print(d)
+#     print(d) # type error(can not multiply sequence by non-int of type 'str')
 #     ```

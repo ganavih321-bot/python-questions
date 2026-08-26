@@ -9,3 +9,7 @@ if age<13:
     print("minor")
 else:
     print("none")
+
+#output:
+#major
+#none

@@ -2,3 +2,5 @@
 #     ```
 #     print(input("type your name: "))
 #     ```
+#no
+print("type your name:")

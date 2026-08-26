@@ -7,3 +7,19 @@ for i in l:
 
 for i in range(len(l)):
     print(l[i])
+
+#output:
+1
+4
+2
+6
+3
+1
+4
+2
+6
+3
+
+# for the first code every element acts as i
+# for the secound code it is printing as the index value of 
+#  all the elements present in the list

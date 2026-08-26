@@ -6,7 +6,7 @@
 # INPUT 2 : abc
 # INPUT 3 : 20.5
 
-
+print(int(input()))
 n=-123456
 m=abs(n)
 print(str(m)==str(m)[::-1])

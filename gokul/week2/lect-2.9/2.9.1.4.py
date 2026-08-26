@@ -15,3 +15,9 @@ if marks<60:
 else:
     print("none")
 
+#output:
+#A
+#B
+#C
+#D
+#none

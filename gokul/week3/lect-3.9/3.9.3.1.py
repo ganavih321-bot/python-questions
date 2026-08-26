@@ -16,3 +16,6 @@ for i in range(10):
 1 x 10 = 10
 
 '''
+
+for i in range(2,11):
+    print("1 X ",i,"=",1*i)

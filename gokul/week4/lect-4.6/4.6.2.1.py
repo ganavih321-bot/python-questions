@@ -2,3 +2,6 @@
 import random
 l=random.sample([1,4,5,2,7,6,55,77,98,44,65],4)
 print(l)
+
+#output:
+# here in this code, random numbers will be printed 

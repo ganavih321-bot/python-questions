@@ -8,4 +8,4 @@ place="sathy"
 
 # gokul of age 25 is from sathy
 
-
+print("gokul is a boy of age 25 from sathy ")

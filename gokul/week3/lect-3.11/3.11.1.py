@@ -19,3 +19,10 @@ input="abcd"
 3 2 d c
 3 3 d d
 '''
+
+s='0123'
+t='abcd'
+
+for i in range(4):
+    for j in range(4):
+        print(i,j,s[i],t[j])

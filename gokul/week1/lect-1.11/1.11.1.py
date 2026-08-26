@@ -1,12 +1,12 @@
 # 1. what wil be the output?
 #     ```
-# s='coffee'
+# s='coffee' 
 # t='bread'
-# print(s)
-# print(t)
-# print(s+t)
+# print(s) #coffee
+# print(t) #bread
+# print(s+t)  #coffeebread
 # u=3
-# print(u+s)
-# print(u*t)
-# print(3.2*"gokul")
-#     ```
+# print(u+s)  #type error
+# print(u*t)  #type error
+# print(3.2*"gokul") #type error
+#```

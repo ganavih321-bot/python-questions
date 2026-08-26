@@ -1,20 +1,19 @@
 # 1. what will be the output?
     
-a=5.7
-b=6
-c=0
-d="abc"
-e="False"
-f=""
-g=-10
-h=0.00000000000001
-i=0.0
-j="0"
-k="0.0"
-l=False
-m=True
+a=5.7                  #true
+b=6                    #true
+c=0                    #false
+d="abc"                 #true
+e="False"               #true
+f=""                    #false
+g=-10                   #true
+h=0.00000000000001       #true
+i=0.0                   #false
+j="0"                   #true
+k="0.0"                 #true
+l=False                #false
+m=True                #true
 
-    
 print(bool(a))
 print(bool(b))
 print(bool(c))
@@ -28,5 +27,4 @@ print(bool(j))
 print(bool(k))
 print(bool(l))
 print(bool(m))
-
 

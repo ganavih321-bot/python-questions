@@ -6,3 +6,5 @@ p=str(input())
 n,p=p,n
 print("Hello",n,"How is the weather in" ,p )
 #     ```
+#output:
+# the value of n at the end of execution will be place

@@ -7,3 +7,8 @@
 # print(n+2)
 # print(n+3)
 # ```
+#output: Enter a number:3
+        # 3
+        # 4
+        # 5
+        # 6

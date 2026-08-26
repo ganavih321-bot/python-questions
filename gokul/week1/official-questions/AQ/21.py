@@ -2,3 +2,5 @@
 # 5. Accept a positive real number 
 # x as input and print 
 # g(x)
+x = float(input())
+print(int(x) if x == int(x) else int(x) + 1)

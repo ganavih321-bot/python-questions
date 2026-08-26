@@ -5,3 +5,7 @@ x="      python        ."
 print(x.lstrip())
 print(x.rstrip())
 print(x.strip())
+
+#python            .
+#       python         .
+#python            .
